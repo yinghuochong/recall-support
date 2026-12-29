@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light dark;
+  --bg: #faf9f6; --text: #263342; --muted: #536479; --brand: #1f3a5f;
+  --link: #2c5784; --rule: #d5dee6; --wash: #e9f0f7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101924; --text: #e8edf3; --muted: #b3c3d3; --brand: #d5e7ff;
+    --link: #a8cffb; --rule: #314256; --wash: #1c2d42;
+  }
+}
+* {box-sizing: border-box}
+body {background: var(--bg); color: var(--text); font: 17px/1.85 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; max-width: 760px; margin: auto; padding: 0 6vw; padding-inline: clamp(20px,6vw,44px)}
+a {color: var(--link); text-underline-offset: .28em; overflow-wrap: anywhere}
+a:focus-visible, summary:focus-visible {outline: 3px solid var(--link); outline-offset: 4px}
+header, footer {display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-block: 26px; font-size: .91em; color: var(--muted)}
+header {border-bottom: 1px solid var(--rule)}
+header a:first-child {display: inline-flex; align-items: center; gap: 12px; font-size: 1.45em; font-weight: 700; color: var(--brand); text-decoration: none}
+img {border-radius: 23%}
+main {margin: 46px 0 60px}
+h1, h2, summary {color: var(--brand); line-height: 1.45; font-weight: 650; text-wrap: balance}
+h1 {font-size: clamp(30px,6vw,42px); letter-spacing: .02em; margin: 0 0 12px}
+h2 {font-size: 1.25em; margin: 1.8em 0 .35em}
+p {margin: .55em 0 1em}
+.lead {color: var(--muted); margin-bottom: 2em}
+details {border-top: 1px solid var(--rule)}
+summary {padding-block: 1.1em; cursor: pointer}
+details p {margin-top: 0; padding-bottom: .45em}
+aside {margin-top: 2.4em; padding: 24px; background: var(--wash); border-radius: 18px}
+aside h2 {margin-top: 0}
+aside p {font-size: .94em; margin-bottom: .65em}
+footer {border-top: 1px solid var(--rule)}
